@@ -94,7 +94,7 @@ const verifyadmin = async (req, res, next) => {
 
 http://localhost:5000
 app.get('/', (req, res) => {
-    res.send('Hello World!')
+    res.send('Hello PizzaHub!')
 })
 //premium user api
 app.get('/users/:id/premium', verifyToken, verifyVendor, async (req, res) => {
